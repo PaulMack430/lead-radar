@@ -1,0 +1,50 @@
+00:24:41  INFO     Collecting video data for 10 accounts
+00:24:41  INFO     
+[1/10] Big Way Hot Pot — tiktok
+00:24:46  INFO       TikTok: 0 videos extracted
+00:24:46  INFO       No videos retrieved
+00:24:46  INFO     
+[2/10] Booster Juice — tiktok
+00:24:51  INFO       TikTok: 0 videos extracted
+00:24:51  INFO       No videos retrieved
+00:24:51  INFO     
+[3/10] Buk Chang Dong Soon Tofu — tiktok
+00:24:57  INFO       TikTok: 0 videos extracted
+00:24:57  INFO       No videos retrieved
+00:24:57  INFO     
+[4/10] Burger King — tiktok
+00:25:02  INFO       TikTok: 0 videos extracted
+00:25:02  INFO       No videos retrieved
+00:25:02  INFO     
+[5/10] California Sandwiches — tiktok
+00:25:07  INFO       TikTok: 0 videos extracted
+00:25:07  INFO       No videos retrieved
+00:25:07  INFO     
+[6/10] Chew Chew's Diner — tiktok
+00:25:13  INFO       TikTok: 0 videos extracted
+00:25:13  INFO       No videos retrieved
+00:25:13  INFO     
+[7/10] Cora Pizza — tiktok
+00:25:18  INFO       TikTok: 0 videos extracted
+00:25:18  INFO       No videos retrieved
+00:25:18  INFO     
+[8/10] Four Brothers Pizza — tiktok
+00:25:23  INFO       TikTok: 0 videos extracted
+00:25:23  INFO       No videos retrieved
+00:25:23  INFO     
+[9/10] Ginger — tiktok
+00:25:29  INFO       TikTok: 0 videos extracted
+00:25:29  INFO       No videos retrieved
+00:25:29  INFO     
+[10/10] Kinton Ramen — tiktok
+00:25:34  INFO       TikTok: 0 videos extracted
+00:25:34  INFO       No videos retrieved
+00:25:34  INFO     
+Done: 0/10
+00:43:46  INFO     Collecting video data for 1 accounts
+00:43:46  INFO     
+[1/1] Drom Taberna — youtube
+00:43:47  INFO       Trends: 2 videos | avg 74 views | best 105 | ratio 1.0x | insufficient_data
+00:43:47  INFO       Stored 49 videos
+00:43:47  INFO     
+Done: 1/1
